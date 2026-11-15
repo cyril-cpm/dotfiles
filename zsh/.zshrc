@@ -69,6 +69,10 @@ function y() {
 	rm -f -- "$tmp"
 }
 
+function Y() {
+	y
+}
+
 function hist() {
 	$(cat ~/.histfile | fzf)
 }
