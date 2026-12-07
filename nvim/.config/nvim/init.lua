@@ -532,3 +532,7 @@ vim.keymap.set('', 'gu', ':DapNew<Enter>') -- Debugger start
 vim.keymap.set('', 'gi', ':DapContinue<Enter>') -- Debugger Continue
 vim.keymap.set('', 'go', ':DapToggleRepl<Enter>') -- Debugger toggle console
 vim.keymap.set('', 'gp', ':DapTerminate<Enter>') -- Debuger terminate
+
+vim.keymap.set('n', '<C-n>', '<cmd>tabnext<cr>', { desc = "Onglet suivant" })
+vim.keymap.set('n', '<C-p>', '<cmd>tabprevious<cr>', { desc = "Onglet précédent" })
+vim.keymap.set('n', '<C-A-n>', '<cmd>tabnew<cr>', { desc = "Nouvel onglet" })

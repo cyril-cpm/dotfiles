@@ -53,6 +53,7 @@ export PYTHONPATH=$HOME/Settingator/src
 
 export PATH=$PATH:$HOME/AppImages/
 export PATH="$HOME/.local/bin:$PATH"
+export PATH=$PATH:$XDG_CONFIG_HOME/sway/utils/
 export EDITOR=$(which nvim)
 
 export FZF_DEFAULT_OPTS="\
