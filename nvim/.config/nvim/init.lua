@@ -206,7 +206,7 @@ local capabilities = blink.get_lsp_capabilities()
 -- LSP
 vim.lsp.config('clangd', {
 	cmd = {
-		'/home/cpm/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd',
+		'/home/cpm/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd',
 		'--background-index',
 		'--header-insertion=never',
 	},
