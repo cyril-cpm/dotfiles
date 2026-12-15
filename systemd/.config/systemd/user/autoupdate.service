@@ -1,0 +1,10 @@
+[Unit]
+Description=Custom Auto Update (dnf flathub and dotfiles)
+After=default.target
+
+[Service]
+Type=oneshot
+ExecStart=notify-send coucou
+
+[Install]
+WantedBy=default.target
