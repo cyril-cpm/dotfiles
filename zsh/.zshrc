@@ -75,7 +75,7 @@ function Y() {
 }
 
 function hist() {
-	$(cat ~/.histfile | fzf)
+	cmd=$(fzf < ~/.histfile) && echo $cmd >> ~/.histfile && $(echo $cmd)
 }
 
 alias :q=exit

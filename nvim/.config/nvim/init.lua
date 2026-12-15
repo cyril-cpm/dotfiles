@@ -107,14 +107,27 @@ vim.api.nvim_create_autocmd("FileType", {
 vim.o.autoindent = true
 
 -- Install treesitter configs for language syntax highlight
-require("nvim-treesitter.configs").setup {
-	ensure_installed = { "c", "lua", "python", "cpp" }, -- adapte à tes langages
-	highlight = { enable = true },
-}
 
-vim.o.foldmethod = "expr"
-vim.o.foldexpr = "nvim_treesitter#foldexpr()"
-vim.o.foldlevel = 99 -- Ouvre les fichiers sans tout plier au démarrage
+require('nvim-treesitter').install { 'cpp', 'python', 'zsh' }
+
+vim.api.nvim_create_autocmd('FileType', {
+	pattern = {'cpp', 'python', 'lua'},
+	callback = function() 
+		vim.treesitter.start() 
+		vim.wo[0][0].foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+		vim.wo[0][0].foldmethod = 'expr'
+		vim.wo[0][0].foldlevel = 99
+	end,
+})
+
+-- require("nvim-treesitter.config").setup {
+-- 	ensure_installed = { "c", "lua", "python", "cpp" }, -- adapte à tes langages
+-- 	highlight = { enable = true },
+-- }
+--
+-- vim.o.foldmethod = "expr"
+-- vim.o.foldexpr = "nvim_treesitter#foldexpr()"
+-- vim.o.foldlevel = 99 -- Ouvre les fichiers sans tout plier au démarrage
 
 -- Telescope
 local t = require("telescope")
@@ -468,7 +481,6 @@ overlength.setup({
 	guibg = global_colors.color9,
 })
 
-overlength.toggle_hi_overlength()
 
 -- ALL CUSTOM KEYMAP --
 -- vim.keymap.set({mode}, {lhs}, {rhs}, {opts})
