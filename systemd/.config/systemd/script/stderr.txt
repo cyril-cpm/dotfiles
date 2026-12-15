@@ -1,0 +1,14 @@
+Updating and loading repositories:
+ Brave Browser                          100% | 151.9 KiB/s |   2.0 KiB |  00m00s
+Repositories loaded.
+Problem: installed package quickshell-0.3.2-1.fc45.x86_64 requires libQt6Gui.so.6(Qt_6.11_PRIVATE_API)(64bit), but none of the providers can be installed
+  - installed package quickshell-0.3.2-1.fc45.x86_64 requires libQt6WaylandClient.so.6(Qt_6.11_PRIVATE_API)(64bit), but none of the providers can be installed
+  - cannot install both qt6-qtbase-gui-6.12.1-1.fc45.x86_64 from updates and qt6-qtbase-gui-6.11.2-4.fc45.x86_64 from @System
+  - cannot install both qt6-qtbase-gui-6.12.1-1.fc45.x86_64 from updates and qt6-qtbase-gui-6.11.2-3.fc45.x86_64 from fedora
+  - cannot install the best update candidate for package quickshell-0.3.2-1.fc45.x86_64
+  - cannot install the best update candidate for package qt6-qtbase-gui-6.11.2-4.fc45.x86_64
+
+Total size of inbound packages is 230 MiB. Need to download 230 MiB.
+After this operation, 17 MiB extra will be used (install 733 MiB, remove 715 MiB).
+The operation will only download packages for the transaction.
+Is this ok [y/N]: 

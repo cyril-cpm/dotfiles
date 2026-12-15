@@ -1,0 +1,277 @@
+Package                                  Arch   Version                            Repository                                                     Size
+Downgrading:
+ quickshell                              x86_64 0:0.2.1^git20260209.dacfa9d-6.fc45 updates                                                     5.7 MiB
+   replacing quickshell                  x86_64 0:0.3.2-1.fc45                     copr:copr.fedorainfracloud.org:errornointernet:quickshell   6.3 MiB
+Upgrading:
+ NetworkManager-sstp                     x86_64 1:1.3.3-1.fc45                     updates                                                   667.0 KiB
+   replacing NetworkManager-sstp         x86_64 1:1.3.1-16.fc45                    fedora                                                    609.1 KiB
+ NetworkManager-sstp-gnome               x86_64 1:1.3.3-1.fc45                     updates                                                   276.0 KiB
+   replacing NetworkManager-sstp-gnome   x86_64 1:1.3.1-16.fc45                    fedora                                                    274.4 KiB
+ abrt                                    x86_64 0:2.17.10-1.fc45                   updates                                                     2.9 MiB
+   replacing abrt                        x86_64 0:2.17.9-1.fc45                    fedora                                                      2.7 MiB
+ abrt-addon-ccpp                         x86_64 0:2.17.10-1.fc45                   updates                                                   291.5 KiB
+   replacing abrt-addon-ccpp             x86_64 0:2.17.9-1.fc45                    fedora                                                    283.2 KiB
+ abrt-addon-kerneloops                   x86_64 0:2.17.10-1.fc45                   updates                                                    86.8 KiB
+   replacing abrt-addon-kerneloops       x86_64 0:2.17.9-1.fc45                    fedora                                                     86.8 KiB
+ abrt-addon-pstoreoops                   x86_64 0:2.17.10-1.fc45                   updates                                                    14.5 KiB
+   replacing abrt-addon-pstoreoops       x86_64 0:2.17.9-1.fc45                    fedora                                                     14.5 KiB
+ abrt-addon-vmcore                       x86_64 0:2.17.10-1.fc45                   updates                                                    39.2 KiB
+   replacing abrt-addon-vmcore           x86_64 0:2.17.9-1.fc45                    fedora                                                     38.6 KiB
+ abrt-addon-xorg                         x86_64 0:2.17.10-1.fc45                   updates                                                    61.8 KiB
+   replacing abrt-addon-xorg             x86_64 0:2.17.9-1.fc45                    fedora                                                     61.8 KiB
+ abrt-cli                                x86_64 0:2.17.10-1.fc45                   updates                                                     0.0   B
+   replacing abrt-cli                    x86_64 0:2.17.9-1.fc45                    fedora                                                      0.0   B
+ abrt-dbus                               x86_64 0:2.17.10-1.fc45                   updates                                                   160.1 KiB
+   replacing abrt-dbus                   x86_64 0:2.17.9-1.fc45                    fedora                                                    160.3 KiB
+ abrt-desktop                            x86_64 0:2.17.10-1.fc45                   updates                                                     0.0   B
+   replacing abrt-desktop                x86_64 0:2.17.9-1.fc45                    fedora                                                      0.0   B
+ abrt-gui                                x86_64 0:2.17.10-1.fc45                   updates                                                    94.7 KiB
+   replacing abrt-gui                    x86_64 0:2.17.9-1.fc45                    fedora                                                     94.1 KiB
+ abrt-gui-libs                           x86_64 0:2.17.10-1.fc45                   updates                                                    31.8 KiB
+   replacing abrt-gui-libs               x86_64 0:2.17.9-1.fc45                    fedora                                                     31.8 KiB
+ abrt-libs                               x86_64 0:2.17.10-1.fc45                   updates                                                    64.8 KiB
+   replacing abrt-libs                   x86_64 0:2.17.9-1.fc45                    fedora                                                     64.7 KiB
+ abrt-plugin-bodhi                       x86_64 0:2.17.10-1.fc45                   updates                                                    45.8 KiB
+   replacing abrt-plugin-bodhi           x86_64 0:2.17.9-1.fc45                    fedora                                                     43.9 KiB
+ abrt-tui                                noarch 0:2.17.10-1.fc45                   updates                                                    79.9 KiB
+   replacing abrt-tui                    noarch 0:2.17.9-1.fc45                    fedora                                                     80.0 KiB
+ ca-certificates                         noarch 0:2026.2.94_v10.0.405-1.fc45       updates                                                     2.6 MiB
+   replacing ca-certificates             noarch 0:2026.2.92_v9.0.319-2.fc45        fedora                                                      2.7 MiB
+ dbus                                    x86_64 1:1.16.6-1.fc45                    updates                                                     0.0   B
+   replacing dbus                        x86_64 1:1.16.4-2.fc45                    updates                                                     0.0   B
+ dbus-common                             noarch 1:1.16.6-1.fc45                    updates                                                    11.2 KiB
+   replacing dbus-common                 noarch 1:1.16.4-2.fc45                    updates                                                    11.2 KiB
+ dbus-daemon                             x86_64 1:1.16.6-1.fc45                    updates                                                   452.3 KiB
+   replacing dbus-daemon                 x86_64 1:1.16.4-2.fc45                    updates                                                   450.7 KiB
+ dbus-libs                               i686   1:1.16.6-1.fc45                    updates                                                   380.9 KiB
+   replacing dbus-libs                   i686   1:1.16.4-2.fc45                    updates                                                   381.0 KiB
+ dbus-libs                               x86_64 1:1.16.6-1.fc45                    updates                                                   357.5 KiB
+   replacing dbus-libs                   x86_64 1:1.16.4-2.fc45                    updates                                                   357.6 KiB
+ dbus-tools                              x86_64 1:1.16.6-1.fc45                    updates                                                    98.8 KiB
+   replacing dbus-tools                  x86_64 1:1.16.4-2.fc45                    updates                                                    98.8 KiB
+ dbus-x11                                x86_64 1:1.16.6-1.fc45                    updates                                                    35.7 KiB
+   replacing dbus-x11                    x86_64 1:1.16.4-2.fc45                    updates                                                    35.7 KiB
+ expat                                   i686   0:2.11.0-1.fc45                    updates                                                   375.2 KiB
+   replacing expat                       i686   0:2.9.0-1.fc45                     updates                                                   356.2 KiB
+ expat                                   x86_64 0:2.11.0-1.fc45                    updates                                                   372.7 KiB
+   replacing expat                       x86_64 0:2.9.0-1.fc45                     updates                                                   349.6 KiB
+ expat-devel                             x86_64 0:2.11.0-1.fc45                    updates                                                   262.2 KiB
+   replacing expat-devel                 x86_64 0:2.9.0-1.fc45                     updates                                                   259.2 KiB
+ glib2                                   i686   0:2.90.2-1.fc45                    updates                                                    16.1 MiB
+   replacing glib2                       i686   0:2.90.1-1.fc45                    updates                                                    16.1 MiB
+ glib2                                   x86_64 0:2.90.2-1.fc45                    updates                                                    15.7 MiB
+   replacing glib2                       x86_64 0:2.90.1-1.fc45                    updates                                                    15.7 MiB
+ glib2-devel                             x86_64 0:2.90.2-1.fc45                    updates                                                    15.8 MiB
+   replacing glib2-devel                 x86_64 0:2.90.1-1.fc45                    updates                                                    15.8 MiB
+ gstreamer1-plugins-good                 x86_64 0:1.28.9-2.fc45                    updates                                                     7.5 MiB
+   replacing gstreamer1-plugins-good     x86_64 0:1.28.9-1.fc45                    updates                                                     7.5 MiB
+ gstreamer1-plugins-good-gtk             x86_64 0:1.28.9-2.fc45                    updates                                                    64.2 KiB
+   replacing gstreamer1-plugins-good-gtk x86_64 0:1.28.9-1.fc45                    updates                                                    64.2 KiB
+ gstreamer1-plugins-good-qt              x86_64 0:1.28.9-2.fc45                    updates                                                   190.0 KiB
+   replacing gstreamer1-plugins-good-qt  x86_64 0:1.28.9-1.fc45                    updates                                                   190.0 KiB
+ gstreamer1-plugins-good-qt6             x86_64 0:1.28.9-2.fc45                    updates                                                   232.1 KiB
+   replacing gstreamer1-plugins-good-qt6 x86_64 0:1.28.9-1.fc45                    updates                                                   236.2 KiB
+ intel-lpmd                              x86_64 0:0.1.1-2.fc45                     updates                                                   444.9 KiB
+   replacing intel-lpmd                  x86_64 0:0.1.0^git20260608.40d18a6-2.fc45 fedora                                                    203.3 KiB
+ kf6-filesystem                          x86_64 0:6.33.0-1.fc45                    updates                                                     1.5 KiB
+   replacing kf6-filesystem              x86_64 0:6.32.0-1.fc45                    updates                                                     1.5 KiB
+ kf6-karchive                            x86_64 0:6.33.0-1.fc45                    updates                                                   884.3 KiB
+   replacing kf6-karchive                x86_64 0:6.32.0-1.fc45                    updates                                                   883.5 KiB
+ kf6-kimageformats                       x86_64 0:6.33.0-1.fc45                    updates                                                     3.4 MiB
+   replacing kf6-kimageformats           x86_64 0:6.32.0-1.fc45                    updates                                                     3.1 MiB
+ kf6-kwindowsystem                       x86_64 0:6.33.0-2.fc45                    updates                                                   759.5 KiB
+   replacing kf6-kwindowsystem           x86_64 0:6.32.0-1.fc45                    updates                                                   740.0 KiB
+ kmscon                                  x86_64 0:10.1.3-3.fc45                    updates                                                     1.5 MiB
+   replacing kmscon                      x86_64 0:10.1.3-2.fc45                    updates                                                     1.5 MiB
+ kmscon-freetype                         x86_64 0:10.1.3-3.fc45                    updates                                                    23.6 KiB
+   replacing kmscon-freetype             x86_64 0:10.1.3-2.fc45                    updates                                                    23.6 KiB
+ langtable                               noarch 0:0.0.72-1.fc45                    updates                                                   243.2 KiB
+   replacing langtable                   noarch 0:0.0.71-2.fc45                    fedora                                                    243.0 KiB
+ libcdr                                  x86_64 0:0.1.11-1.fc45                    updates                                                   997.5 KiB
+   replacing libcdr                      x86_64 0:0.1.9-1.fc45                     fedora                                                    894.3 KiB
+ libcloudproviders                       i686   0:0.4.2-1.fc45                     updates                                                   123.5 KiB
+   replacing libcloudproviders           i686   0:0.4.1-1.fc45                     fedora                                                    123.3 KiB
+ libcloudproviders                       x86_64 0:0.4.2-1.fc45                     updates                                                   128.2 KiB
+   replacing libcloudproviders           x86_64 0:0.4.1-1.fc45                     fedora                                                    124.0 KiB
+ libcupsfilters                          x86_64 1:2.2.1^20261125.c13d9e8-3.fc45    updates                                                     1.4 MiB
+   replacing libcupsfilters              x86_64 1:2.2.1^20261125.c13d9e8-2.fc45    updates                                                     1.4 MiB
+ libdeflate                              x86_64 0:1.27-1.fc45                      updates                                                   138.9 KiB
+   replacing libdeflate                  x86_64 0:1.26-1.fc45                      fedora                                                    119.9 KiB
+ libpagemaker                            x86_64 0:0.0.5-1.fc45                     updates                                                   146.9 KiB
+   replacing libpagemaker                x86_64 0:0.0.4-29.fc45                    fedora                                                    158.6 KiB
+ libqtxdg                                x86_64 0:4.5.0-3.fc45                     updates                                                   439.7 KiB
+   replacing libqtxdg                    x86_64 0:4.5.0-1.fc45                     updates                                                   439.6 KiB
+ librevenge                              x86_64 0:0.0.7-2.fc45                     updates                                                   777.5 KiB
+   replacing librevenge                  x86_64 0:0.0.6-1.fc45                     fedora                                                    768.6 KiB
+ libudisks2                              x86_64 0:2.12.0-1.fc45                    updates                                                     1.0 MiB
+   replacing libudisks2                  x86_64 0:2.11.2-1.fc45                    fedora                                                      1.0 MiB
+ mbedtls                                 x86_64 0:3.6.8-1.fc45                     updates                                                     1.4 MiB
+   replacing mbedtls                     x86_64 0:3.6.7-2.fc45                     fedora                                                      1.4 MiB
+ mcelog                                  x86_64 3:214-1.fc45                       updates                                                   210.3 KiB
+   replacing mcelog                      x86_64 3:213-1.fc45                       updates                                                   191.9 KiB
+ neovim                                  x86_64 0:0.13.0-2.fc45                    updates                                                    34.6 MiB
+   replacing neovim                      x86_64 0:0.12.7-1.fc45                    updates                                                    33.1 MiB
+ nspr                                    i686   0:4.41.0-2.fc45                    updates                                                   343.9 KiB
+   replacing nspr                        i686   0:4.41.0-1.fc45                    updates                                                   343.9 KiB
+ nspr                                    x86_64 0:4.41.0-2.fc45                    updates                                                   327.1 KiB
+   replacing nspr                        x86_64 0:4.41.0-1.fc45                    updates                                                   327.1 KiB
+ nss                                     i686   0:3.135.0-1.fc45                   updates                                                     2.1 MiB
+   replacing nss                         i686   0:3.134.0-1.fc45                   updates                                                     2.1 MiB
+ nss                                     x86_64 0:3.135.0-1.fc45                   updates                                                     2.0 MiB
+   replacing nss                         x86_64 0:3.134.0-1.fc45                   updates                                                     2.0 MiB
+ nss-softokn                             i686   0:3.135.0-1.fc45                   updates                                                     2.3 MiB
+   replacing nss-softokn                 i686   0:3.134.0-1.fc45                   updates                                                     2.3 MiB
+ nss-softokn                             x86_64 0:3.135.0-1.fc45                   updates                                                     2.1 MiB
+   replacing nss-softokn                 x86_64 0:3.134.0-1.fc45                   updates                                                     2.1 MiB
+ nss-softokn-freebl                      i686   0:3.135.0-1.fc45                   updates                                                     1.2 MiB
+   replacing nss-softokn-freebl          i686   0:3.134.0-1.fc45                   updates                                                     1.2 MiB
+ nss-softokn-freebl                      x86_64 0:3.135.0-1.fc45                   updates                                                     1.1 MiB
+   replacing nss-softokn-freebl          x86_64 0:3.134.0-1.fc45                   updates                                                     1.1 MiB
+ nss-sysinit                             x86_64 0:3.135.0-1.fc45                   updates                                                    22.0 KiB
+   replacing nss-sysinit                 x86_64 0:3.134.0-1.fc45                   updates                                                    22.0 KiB
+ nss-tools                               x86_64 0:3.135.0-1.fc45                   updates                                                     2.2 MiB
+   replacing nss-tools                   x86_64 0:3.134.0-1.fc45                   updates                                                     2.2 MiB
+ nss-util                                i686   0:3.135.0-1.fc45                   updates                                                   200.1 KiB
+   replacing nss-util                    i686   0:3.134.0-1.fc45                   updates                                                   200.1 KiB
+ nss-util                                x86_64 0:3.135.0-1.fc45                   updates                                                   208.8 KiB
+   replacing nss-util                    x86_64 0:3.134.0-1.fc45                   updates                                                   208.8 KiB
+ openssl                                 x86_64 1:4.0.4-1.fc45                     updates                                                     1.9 MiB
+   replacing openssl                     x86_64 1:4.0.3-1.fc45                     fedora                                                      1.9 MiB
+ openssl-devel                           x86_64 1:4.0.4-1.fc45                     updates                                                     4.7 MiB
+   replacing openssl-devel               x86_64 1:4.0.3-1.fc45                     fedora                                                      4.7 MiB
+ openssl-libs                            i686   1:4.0.4-1.fc45                     updates                                                     6.0 MiB
+   replacing openssl-libs                i686   1:4.0.3-1.fc45                     fedora                                                      6.0 MiB
+ openssl-libs                            x86_64 1:4.0.4-1.fc45                     updates                                                     6.7 MiB
+   replacing openssl-libs                x86_64 1:4.0.3-1.fc45                     fedora                                                      6.7 MiB
+ pango                                   i686   0:1.58.3-1.fc45                    updates                                                     1.0 MiB
+   replacing pango                       i686   0:1.58.2-1.fc45                    fedora                                                      1.0 MiB
+ pango                                   x86_64 0:1.58.3-1.fc45                    updates                                                     1.0 MiB
+   replacing pango                       x86_64 0:1.58.2-1.fc45                    fedora                                                      1.0 MiB
+ pango-devel                             x86_64 0:1.58.3-1.fc45                    updates                                                     1.5 MiB
+   replacing pango-devel                 x86_64 0:1.58.2-1.fc45                    fedora                                                      1.5 MiB
+ patch                                   x86_64 0:2.8.1-1.fc45                     updates                                                   226.7 KiB
+   replacing patch                       x86_64 0:2.8-6.fc45                       fedora                                                    226.6 KiB
+ perl-TimeDate                           noarch 1:2.36-1.fc45                      updates                                                   196.2 KiB
+   replacing perl-TimeDate               noarch 1:2.35-2.fc45                      fedora                                                    189.8 KiB
+ pyproject-srpm-macros                   noarch 0:1.24.2-1.fc45                    updates                                                     4.0 KiB
+   replacing pyproject-srpm-macros       noarch 0:1.24.1-1.fc45                    updates                                                     4.0 KiB
+ python-pyqt6-rpm-macros                 noarch 0:6.12.1-1.fc45                    updates                                                   144.0   B
+   replacing python-pyqt6-rpm-macros     noarch 0:6.11.0-8.fc45                    fedora                                                    144.0   B
+ python-unversioned-command              noarch 0:3.15.2-1.fc45                    updates                                                    23.0   B
+   replacing python-unversioned-command  noarch 0:3.15.0-1.fc45                    fedora                                                     23.0   B
+ python3                                 x86_64 0:3.15.2-1.fc45                    updates                                                    28.7 KiB
+   replacing python3                     x86_64 0:3.15.0-1.fc45                    fedora                                                     28.7 KiB
+ python3-abrt                            x86_64 0:2.17.10-1.fc45                   updates                                                    71.7 KiB
+   replacing python3-abrt                x86_64 0:2.17.9-1.fc45                    fedora                                                     71.8 KiB
+ python3-abrt-addon                      noarch 0:2.17.10-1.fc45                   updates                                                    19.7 KiB
+   replacing python3-abrt-addon          noarch 0:2.17.9-1.fc45                    fedora                                                     18.6 KiB
+ python3-langtable                       noarch 0:0.0.72-1.fc45                    updates                                                     1.7 MiB
+   replacing python3-langtable           noarch 0:0.0.71-2.fc45                    fedora                                                      1.7 MiB
+ python3-libs                            x86_64 0:3.15.2-1.fc45                    updates                                                    48.3 MiB
+   replacing python3-libs                x86_64 0:3.15.0-1.fc45                    fedora                                                     48.3 MiB
+ python3-pyqt6                           x86_64 0:6.12.1-1.fc45                    updates                                                     5.5 MiB
+   replacing python3-pyqt6               x86_64 0:6.11.0-8.fc45                    fedora                                                      5.8 MiB
+ python3-pyqt6-base                      x86_64 0:6.12.1-1.fc45                    updates                                                    16.8 MiB
+   replacing python3-pyqt6-base          x86_64 0:6.11.0-8.fc45                    fedora                                                     16.0 MiB
+ python3-pyqt6-sip                       x86_64 0:13.13.0-1.fc45                   updates                                                   162.6 KiB
+   replacing python3-pyqt6-sip           x86_64 0:13.11.1-4.fc45                   fedora                                                    162.6 KiB
+ python3-pyqt6-webengine                 x86_64 0:6.140.1-1.fc45                   updates                                                   685.4 KiB
+   replacing python3-pyqt6-webengine     x86_64 0:6.11.0-4.fc45                    fedora                                                    680.9 KiB
+ python3-tkinter                         x86_64 0:3.15.2-1.fc45                    updates                                                     2.1 MiB
+   replacing python3-tkinter             x86_64 0:3.15.0-1.fc45                    fedora                                                      2.1 MiB
+ python3-unbound                         x86_64 0:1.26.3-1.fc45                    updates                                                   522.6 KiB
+   replacing python3-unbound             x86_64 0:1.26.2-2.fc45                    updates                                                   522.6 KiB
+ qt6-filesystem                          x86_64 0:6.12.1-1.fc45                    updates                                                     0.0   B
+   replacing qt6-filesystem              x86_64 0:6.11.2-1.fc45                    fedora                                                      0.0   B
+ qt6-qt5compat                           x86_64 0:6.12.1-1.fc45                    updates                                                     2.3 MiB
+   replacing qt6-qt5compat               x86_64 0:6.11.2-1.fc45                    fedora                                                      2.1 MiB
+ qt6-qtbase                              x86_64 0:6.12.1-1.fc45                    updates                                                    14.2 MiB
+   replacing qt6-qtbase                  x86_64 0:6.11.2-4.fc45                    updates                                                    13.9 MiB
+ qt6-qtbase-common                       noarch 0:6.12.1-1.fc45                    updates                                                    76.0   B
+   replacing qt6-qtbase-common           noarch 0:6.11.2-4.fc45                    updates                                                    76.0   B
+ qt6-qtbase-gui                          x86_64 0:6.12.1-1.fc45                    updates                                                    27.6 MiB
+   replacing qt6-qtbase-gui              x86_64 0:6.11.2-4.fc45                    updates                                                    27.4 MiB
+ qt6-qtconnectivity                      x86_64 0:6.12.1-1.fc45                    updates                                                     1.6 MiB
+   replacing qt6-qtconnectivity          x86_64 0:6.11.2-1.fc45                    fedora                                                      1.6 MiB
+ qt6-qtdeclarative                       x86_64 0:6.12.1-1.fc45                    updates                                                    69.3 MiB
+   replacing qt6-qtdeclarative           x86_64 0:6.11.2-3.fc45                    updates                                                    59.3 MiB
+ qt6-qtmultimedia                        x86_64 0:6.12.1-1.fc45                    updates                                                     4.7 MiB
+   replacing qt6-qtmultimedia            x86_64 0:6.11.2-2.fc45                    fedora                                                      4.4 MiB
+ qt6-qtpdf                               x86_64 0:6.140.0-2.fc45                   updates                                                    24.9 MiB
+   replacing qt6-qtpdf                   x86_64 0:6.11.2-4.fc45                    fedora                                                     24.4 MiB
+ qt6-qtpositioning                       x86_64 0:6.12.1-1.fc45                    updates                                                     1.6 MiB
+   replacing qt6-qtpositioning           x86_64 0:6.11.2-1.fc45                    fedora                                                      1.6 MiB
+ qt6-qtquick3d                           x86_64 0:6.12.1-1.fc45                    updates                                                    15.9 MiB
+   replacing qt6-qtquick3d               x86_64 0:6.11.2-1.fc45                    fedora                                                     15.6 MiB
+ qt6-qtquicktimeline                     x86_64 0:6.12.1-1.fc45                    updates                                                   296.2 KiB
+   replacing qt6-qtquicktimeline         x86_64 0:6.11.2-1.fc45                    fedora                                                    308.2 KiB
+ qt6-qtremoteobjects                     x86_64 0:6.12.1-1.fc45                    updates                                                     1.6 MiB
+   replacing qt6-qtremoteobjects         x86_64 0:6.11.2-1.fc45                    fedora                                                      1.6 MiB
+ qt6-qtsensors                           x86_64 0:6.12.1-1.fc45                    updates                                                   949.9 KiB
+   replacing qt6-qtsensors               x86_64 0:6.11.2-1.fc45                    fedora                                                    963.7 KiB
+ qt6-qtserialport                        x86_64 0:6.12.1-1.fc45                    updates                                                   230.5 KiB
+   replacing qt6-qtserialport            x86_64 0:6.11.2-1.fc45                    fedora                                                    230.3 KiB
+ qt6-qtshadertools                       x86_64 0:6.12.1-1.fc45                    updates                                                     7.2 MiB
+   replacing qt6-qtshadertools           x86_64 0:6.11.2-1.fc45                    fedora                                                      7.0 MiB
+ qt6-qtspeech                            x86_64 0:6.12.1-1.fc45                    updates                                                   376.3 KiB
+   replacing qt6-qtspeech                x86_64 0:6.11.2-1.fc45                    fedora                                                    375.9 KiB
+ qt6-qtspeech-flite                      x86_64 0:6.12.1-1.fc45                    updates                                                   144.4 KiB
+   replacing qt6-qtspeech-flite          x86_64 0:6.11.2-1.fc45                    fedora                                                    143.7 KiB
+ qt6-qtsvg                               x86_64 0:6.12.1-1.fc45                    updates                                                   955.7 KiB
+   replacing qt6-qtsvg                   x86_64 0:6.11.2-1.fc45                    fedora                                                    947.8 KiB
+ qt6-qttools-common                      noarch 0:6.12.1-1.fc45                    updates                                                     7.5 KiB
+   replacing qt6-qttools-common          noarch 0:6.11.2-2.fc45                    updates                                                     7.5 KiB
+ qt6-qttools-libs-designer               x86_64 0:6.12.1-1.fc45                    updates                                                     6.0 MiB
+   replacing qt6-qttools-libs-designer   x86_64 0:6.11.2-2.fc45                    updates                                                     6.0 MiB
+ qt6-qttools-libs-help                   x86_64 0:6.12.1-1.fc45                    updates                                                   663.9 KiB
+   replacing qt6-qttools-libs-help       x86_64 0:6.11.2-2.fc45                    updates                                                   631.1 KiB
+ qt6-qttranslations                      noarch 0:6.12.1-1.fc45                    updates                                                    16.1 MiB
+   replacing qt6-qttranslations          noarch 0:6.11.2-1.fc45                    fedora                                                     15.5 MiB
+ qt6-qtwayland                           x86_64 0:6.12.1-1.fc45                    updates                                                     3.6 MiB
+   replacing qt6-qtwayland               x86_64 0:6.11.2-1.fc45                    fedora                                                      3.3 MiB
+ qt6-qtwebchannel                        x86_64 0:6.12.1-1.fc45                    updates                                                   464.2 KiB
+   replacing qt6-qtwebchannel            x86_64 0:6.11.2-1.fc45                    fedora                                                    459.5 KiB
+ qt6-qtwebengine                         x86_64 0:6.140.0-2.fc45                   updates                                                   277.9 MiB
+   replacing qt6-qtwebengine             x86_64 0:6.11.2-4.fc45                    fedora                                                    276.9 MiB
+ qt6-qtwebengine-devtools                x86_64 0:6.140.0-2.fc45                   updates                                                    11.2 MiB
+   replacing qt6-qtwebengine-devtools    x86_64 0:6.11.2-4.fc45                    fedora                                                     11.2 MiB
+ qt6-qtwebsockets                        x86_64 0:6.12.1-1.fc45                    updates                                                   340.9 KiB
+   replacing qt6-qtwebsockets            x86_64 0:6.11.2-1.fc45                    fedora                                                    328.2 KiB
+ qt6-qtwebview                           x86_64 0:6.12.1-1.fc45                    updates                                                   284.9 KiB
+   replacing qt6-qtwebview               x86_64 0:6.11.2-1.fc45                    fedora                                                    288.7 KiB
+ qt6-srpm-macros                         noarch 0:6.12.1-1.fc45                    updates                                                   472.0   B
+   replacing qt6-srpm-macros             noarch 0:6.11.2-1.fc45                    fedora                                                    472.0   B
+ udisks2                                 x86_64 0:2.12.0-1.fc45                    updates                                                     3.2 MiB
+   replacing udisks2                     x86_64 0:2.11.2-1.fc45                    fedora                                                      3.0 MiB
+ udisks2-btrfs                           x86_64 0:2.12.0-1.fc45                    updates                                                   603.3 KiB
+   replacing udisks2-btrfs               x86_64 0:2.11.2-1.fc45                    fedora                                                    594.9 KiB
+ udisks2-iscsi                           x86_64 0:2.12.0-1.fc45                    updates                                                   615.6 KiB
+   replacing udisks2-iscsi               x86_64 0:2.11.2-1.fc45                    fedora                                                    607.2 KiB
+ udisks2-lvm2                            x86_64 0:2.12.0-1.fc45                    updates                                                   664.6 KiB
+   replacing udisks2-lvm2                x86_64 0:2.11.2-1.fc45                    fedora                                                    656.0 KiB
+ unbound-anchor                          x86_64 0:1.26.3-1.fc45                    updates                                                    56.5 KiB
+   replacing unbound-anchor              x86_64 0:1.26.2-2.fc45                    updates                                                    56.5 KiB
+ unbound-libs                            x86_64 0:1.26.3-1.fc45                    updates                                                     1.6 MiB
+   replacing unbound-libs                x86_64 0:1.26.2-2.fc45                    updates                                                     1.6 MiB
+ vim-data                                noarch 2:9.2.1514-1.fc45                  updates                                                    10.2 KiB
+   replacing vim-data                    noarch 2:9.2.1302-3.fc45                  updates                                                    10.2 KiB
+ vim-filesystem                          noarch 2:9.2.1514-1.fc45                  updates                                                    40.0   B
+   replacing vim-filesystem              noarch 2:9.2.1302-3.fc45                  updates                                                    40.0   B
+ vim-minimal                             x86_64 2:9.2.1514-1.fc45                  updates                                                     1.8 MiB
+   replacing vim-minimal                 x86_64 2:9.2.1302-3.fc45                  updates                                                     1.8 MiB
+ xcb-imdkit                              x86_64 0:1.0.11-1.fc45                    updates                                                   560.2 KiB
+   replacing xcb-imdkit                  x86_64 0:1.0.9-7.fc45                     fedora                                                    548.1 KiB
+ xxd                                     x86_64 2:9.2.1514-1.fc45                  updates                                                    33.3 KiB
+   replacing xxd                         x86_64 2:9.2.1302-3.fc45                  updates                                                    33.3 KiB
+Installing dependencies:
+ jxrlib                                  x86_64 0:1.4.7-2.fc45                     updates                                                   775.6 KiB
+Skipping packages with conflicts:
+ qt6-qtbase-gui                          x86_64 6.11.2-3.fc45                      fedora                                                     27.4 MiB
+
+Transaction Summary:
+ Installing:         1 package
+ Upgrading:        130 packages
+ Replacing:        131 packages
+ Downgrading:        1 package
+ Skipping:           1 package
+
