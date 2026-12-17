@@ -85,3 +85,7 @@ alias lla="ls -la"
 alias get_idf=". $HOME/esp/esp-idf/export.sh"
 alias wal_reload="py -m pywal -l -f solarPunk"
 alias ivim="get_idf && nvim"
+
+swayGetFocusedWS() {
+    swaymsg -t get_workspaces | jq -r '.[] | select(.focused) | .num'
+}
