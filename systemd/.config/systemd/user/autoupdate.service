@@ -4,7 +4,7 @@ After=graphical-session.target
 
 [Service]
 Type=oneshot
-ExecStart=notify-send coucou
+ExecStart=autoupdate.sh
 
 [Install]
 WantedBy=graphical-session.target
