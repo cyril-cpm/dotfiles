@@ -4,7 +4,7 @@ After=graphical-session.target
 
 [Service]
 Type=oneshot
-ExecStart=autoupdate.sh
+ExecStart=/home/cpm/.config/systemd/script/autoupdate.sh
 
 [Install]
 WantedBy=graphical-session.target
