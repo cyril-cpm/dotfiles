@@ -108,7 +108,7 @@ vim.o.autoindent = true
 
 -- Install treesitter configs for language syntax highlight
 
-require('nvim-treesitter').install { 'cpp', 'python', 'zsh' }
+require('nvim-treesitter').install { 'cpp', 'python', 'zsh', 'markdown', 'markdown_inline' }
 
 vim.api.nvim_create_autocmd('FileType', {
 	pattern = {'cpp', 'python', 'lua'},
