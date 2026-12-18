@@ -3,7 +3,7 @@
 ws=$(swaymsg -t get_workspaces | jq -r '.[] | select(.focused) | .num')
 ws=$((ws - 1))
 
-tmux new-session -A $ws
+# tmux new-session -A $ws
 
 # sessionExist=$(tmux list-sessions | awk '{if ($1 == "$ws:") print}' | wc -l)
 #
