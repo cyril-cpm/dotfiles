@@ -6,6 +6,7 @@ ws=$((ws - 1))
 sessionExist=$(tmux list-sessions | awk '{if ($1 == "$ws:") print}' | wc -l)
 
 if [[ $sessionExist -eq 0 ]]; then
+	echo $TMUX >> tmux.log
 	tmux new-session -s "$ws"
 fi
 
