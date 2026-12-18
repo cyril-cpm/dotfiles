@@ -5,5 +5,5 @@ ws=$((ws - 1))
 
 sessionExist=$(tmux list-sessions | awk '{if ($1 == "$ws:") print}' | wc -l)
 
-tmux attach-session $ws
+tmux attach-session -t $ws
 
