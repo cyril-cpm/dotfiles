@@ -1,3 +1,3 @@
 #!/bin/zsh
 
-swayGetFocusedWS >> tmux.log
+swayGetFocusedWS >> ~/tmux.log
