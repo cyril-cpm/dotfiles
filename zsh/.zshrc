@@ -18,7 +18,8 @@ then
 	(git -C $HOME/dotfiles pull >> /dev/null &)
 	(git -C $HOME/kanban pull >> /dev/null &)
 
-	notify-send $(tmux start-server)
+	tmux start-server
+	notify-send $?
 	$XDG_CONFIG_HOME/tmux/handleSession.sh
 
 	(pushDotfiles &)
