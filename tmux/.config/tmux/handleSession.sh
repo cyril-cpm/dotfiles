@@ -1,7 +1,6 @@
 #!/bin/zsh
 
-ws=$((swaymsg -t get_workspaces | jq -r '.[] | select(.focused) | .num' - 1))
+ws=$(swaymsg -t get_workspaces | jq -r '.[] | select(.focused) | .num')
 
-echo $ws >> tmux.log
-
+tmux switch-client -t $((ws - 1))
 
