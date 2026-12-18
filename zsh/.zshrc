@@ -18,7 +18,7 @@ then
 	(git -C $HOME/dotfiles pull >> /dev/null &)
 	(git -C $HOME/kanban pull >> /dev/null &)
 
-	tmux start-server; $XDG_CONFIG_HOME/tmux/handleSession.sh
+	$XDG_CONFIG_HOME/tmux/handleSession.sh 2>/dev/null
 
 	(pushDotfiles &)
 	(pushKanbanFiles &)
