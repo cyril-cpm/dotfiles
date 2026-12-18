@@ -20,8 +20,8 @@ then
 
 	$XDG_CONFIG_HOME/tmux/handleSession.sh 2>/dev/null
 
-	# (pushDotfiles &)
-	# (pushKanbanFiles &)
+	(pushDotfiles &)
+	(pushKanbanFiles &)
 
 	exit
 fi
