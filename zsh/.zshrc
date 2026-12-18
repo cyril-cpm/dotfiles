@@ -15,13 +15,13 @@ then
 		git -C $HOME/kanban push
 	}
 
-	(git -C $HOME/dotfiles pull >> /dev/null &)
-	(git -C $HOME/kanban pull >> /dev/null &)
+	# (git -C $HOME/dotfiles pull >> /dev/null &)
+	# (git -C $HOME/kanban pull >> /dev/null &)
 
 	$XDG_CONFIG_HOME/tmux/handleSession.sh 2>/dev/null
 
-	(pushDotfiles &)
-	(pushKanbanFiles &)
+	# (pushDotfiles &)
+	# (pushKanbanFiles &)
 
 	exit
 fi
