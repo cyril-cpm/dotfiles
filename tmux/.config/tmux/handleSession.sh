@@ -1,3 +1,3 @@
 #!/bin/zsh
 
-swayGetFocusedWS >> ~/tmux.log
+swaymsg -t get_workspaces | jq -r '.[] | select(.focused) | .num' >> ~/tmux.log
