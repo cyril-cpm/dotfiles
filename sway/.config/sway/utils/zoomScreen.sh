@@ -1,8 +1,8 @@
 #!/usr/bin/env zsh
 set -euo pipefail
 
-OUTPUT="eDP-1"
-STATE_FILE="/tmp/zFactor"
+OUTPUT=$(swaymsg -t get_outputs | jq -r '.[] | select(.focused) | .name')
+STATE_FILE="/tmp/zFactor_$OUTPUT"
 STEP="0.1"
 MIN_SCALE="0.5"
 MAX_SCALE="4.0"
