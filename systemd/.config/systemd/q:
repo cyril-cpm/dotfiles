@@ -1,0 +1,85 @@
+[4mNOTIFY-SEND[24m(1)                               User Commands                              [4mNOTIFY-SEND[24m(1)
+
+[1mNAME[0m
+     notify-send - a program to send desktop notifications
+
+[1mSYNOPSIS[0m
+     [1mnotify-send [22m[[4mOPTIONS[24m] {[4msummary[24m} [[4mbody[24m]
+
+[1mDESCRIPTION[0m
+     With  [1mnotify-send  [22myou  can send desktop notifications to the user via a notification daemon from
+     the command line. These notifications can be used to inform the user about an  event  or  display
+     some form of information without getting in the user’s way.
+
+[1mOPTIONS[0m
+     [1m-?[22m, [1m--help[0m
+         Show help and exit.
+
+     [1m-a[22m, [1m--app-name[22m=[4mAPP_NAME[0m
+         Specifies the app name for the notification.
+
+     [1m-A[22m, [1m--action[22m=[[4mNAME[24m=][4mText...[0m
+         Specifies  the  actions to display to the user. Implies [1m--wait [22mto wait for user input. May be
+         set multiple times. The [4mNAME[24m of the action is output to stdout. If [4mNAME[24m is not specified, the
+         numerical index of the option is used (starting with 1).
+
+     [1m--selected-action-fd[22m=[4mFILE_DESCRIPTOR[0m
+         File descriptor where to write the action chosen by the user.
+
+     [1m--activation-token-fd[22m=[4mFILE_DESCRIPTOR[0m
+         File descriptor where to write the action activation token. The daemon must support it.
+
+     [1m-u[22m, [1m--urgency[22m=[4mLEVEL[0m
+         Specifies the urgency level (low, normal, critical).
+
+     [1m-t[22m, [1m--expire-time[22m=[4mTIME[0m
+         The duration, in milliseconds, for the notification to appear on screen.
+
+         Not all implementations use this parameter. GNOME Shell and  Notify  OSD  always  ignore  it,
+         while Plasma ignores it for notifications with the critical urgency level.
+
+     [1m-i[22m, [1m--icon[22m=[4mICON[0m
+         Specifies an icon filename or stock icon to display.
+
+     [1m-n[22m, [1m--app-icon[22m=[4mICON[0m
+         Specifies  an  application  icon filename or app icon name. The server may or may not display
+         it.
+
+     [1m-c[22m, [1m--category[22m=[4mTYPE[24m[,[4mTYPE[24m...]
+         Specifies the notification category.
+
+     [1m-h[22m, [1m--hint[22m=[4mTYPE[24m:[4mNAME[24m:[4mVALUE[0m
+         Specifies basic extra data to pass. Valid types are BOOLEAN, INT, DOUBLE,  STRING,  BYTE  and
+         VARIANT.
+
+     [1m-p[22m, [1m--print-id[0m
+         Print the notification ID.
+
+     [1m--id-fd=[4m[22mFILE_DESCRIPTOR[0m
+         File descriptor where to write the notification ID.
+
+     [1m-r[22m, [1m--replace-id[22m=[4mREPLACE_ID[0m
+         The ID of the notification to replace.
+
+     [1m-w[22m, [1m--wait[0m
+         Wait  for the notification to be closed before exiting. If the [1mexpire-time [22mis set, it will be
+         used as the maximum waiting time.
+
+     [1m-e[22m, [1m--transient[0m
+         Show a transient notification. Transient notifications by-pass the server's persistence capa‐
+         bility, if any. And so it won't be preserved until the user acknowledges it.
+
+[1mSEE ALSO[0m
+     The Desktop Notification Spec on [34m[1mhttps://specifications.freedesktop.org/notification-spec/[0m[1m[22m.
+
+[1mAUTHORS[0m
+     [1mAndre Filipe de Assuncao e Brito [22m<decko@noisemakers.org>
+         Original author
+
+     [1mPaul van Tilburg [22m<paulvt@debian.org>
+         Original author
+
+     [1mRiccardo Setti [22m<giskard@debian.org>
+         Original author
+
+libnotify                                                                               [4mNOTIFY-SEND[24m(1)
